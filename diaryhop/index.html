@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>Diary Hop Support</title>
+<link rel="icon" href="icon.png">
+<meta name="description" content="Diary Hop is a journal you pass around with your friends, on iPhone and iPad. No sign-up, no ads, no data collected.">
 <style>
   :root {
     --bg: #fbfaf7; --fg: #24221f; --muted: #6b665e; --line: #e4e0d8; --accent: #5a4aa0; --box: #f1eee7;
@@ -29,6 +31,15 @@
   .lede { color: var(--muted); margin-bottom: 1.6em; }
   .contact { background: var(--box); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
   .contact p:last-child { margin-bottom: 0; }
+  .store { display: inline-block; border-radius: 9px; margin: 0 0 1.6em; }
+  .store img { display: block; height: 44px; width: auto; }
+  .more { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 12px; margin: 1.4em 0 0; }
+  .also { display: flex; align-items: center; gap: 14px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--fg); text-decoration: none; line-height: 1.4; }
+  .also:hover { border-color: var(--accent); }
+  .also img { width: 48px; height: 48px; display: block; flex: none; }
+  .also .sq { border-radius: 11px; }
+  .also b { display: block; }
+  .also span { color: var(--muted); font-size: 0.95rem; }
   footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
 </style>
 </head>
@@ -36,6 +47,7 @@
 <main>
 <h1>Diary Hop Support</h1>
 <p class="lede">Diary Hop is a journal you pass around with your friends: everyone writes or draws a page, then sends it to the next friend. You can also keep one just for yourself.</p>
+<a class="store" href="https://apps.apple.com/app/id6838946592"><img src="../badges/app-store-black.svg" alt="Download on the App Store" width="132" height="44"></a>
 <div class="contact">
 <p><strong>Need help?</strong> Email <a href="mailto:rabbitoken22@gmail.com">rabbitoken22@gmail.com</a>, or open Paper Moon (the moon at the top of the home screen) and tap <strong>Report a problem</strong> at the bottom. Include your iOS version and what happened.</p>
 </div>
@@ -68,6 +80,10 @@
 <li>Slurs and harsh swear words are starred out. You can Hide or Report anyone, and reports reach the developer, who looks into each one.</li>
 <li>Your notebooks live on your iPhone and in iCloud. The developer can't see them, so Hide, Leave this notebook and Delete this notebook are how anything is stopped or removed.</li>
 </ul>
+<div class="more">
+<a class="also" href="../"><img class="sq" src="../img/icon.png" alt="" width="48" height="48"><div><b>SideScoop</b><span>Notes and to-dos at the edge of your screen. Mac and iPhone.</span></div></a>
+<a class="also" href="../drawer/"><img src="../drawer/img/icon.png" alt="" width="48" height="48"><div><b>SideDrawer</b><span>Your files slide in from the edge. Mac.</span></div></a>
+</div>
 <footer>Diary Hop · Support</footer>
 </main>
 </body>

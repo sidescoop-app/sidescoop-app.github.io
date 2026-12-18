@@ -75,6 +75,13 @@
   td:first-child { white-space: nowrap; padding-right: 14px; }
   td { overflow-wrap: anywhere; }
   .tag { font-size: 0.78em; font-weight: 600; letter-spacing: 0.03em; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 0 7px; margin-left: 4px; white-space: nowrap; }
+  .more { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 12px; margin: 1.4em 0 0; }
+  .also { display: flex; align-items: center; gap: 14px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--key); color: var(--fg); text-decoration: none; line-height: 1.4; }
+  .also:hover { border-color: var(--accent); }
+  .also img { width: 48px; height: 48px; display: block; flex: none; }
+  .also .sq { border-radius: 11px; }
+  .also b { display: block; }
+  .also span { color: var(--muted); font-size: 0.95rem; }
   footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
 </style>
 </head>
@@ -106,6 +113,11 @@
 
 <div class="contact">
 <p><strong>Need help?</strong> Email <a href="mailto:rabbitoken22@gmail.com">rabbitoken22@gmail.com</a>. Include your macOS or iOS version, the SideScoop version (on the Mac: menu bar icon › <strong>About SideScoop</strong>; on iPhone: Settings › General › iPhone Storage › SideScoop) and what happened.</p>
+</div>
+
+<div class="more">
+<a class="also" href="drawer/"><img src="drawer/img/icon.png" alt="" width="48" height="48"><div><b>SideDrawer</b><span>Your files slide in from the edge. Mac.</span></div></a>
+<a class="also" href="diaryhop/"><img class="sq" src="diaryhop/icon.png" alt="" width="48" height="48"><div><b>Diary Hop</b><span>A journal you pass around with friends. iPhone and iPad.</span></div></a>
 </div>
 
 <h2 id="faq">Common questions</h2>

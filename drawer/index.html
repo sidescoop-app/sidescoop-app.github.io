@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>SideDrawer Support</title>
+<title>SideDrawer: Quick File Access for Mac</title>
+<link rel="icon" href="img/icon.png">
+<meta name="description" content="A file sidebar for your Mac. Push the pointer to the screen edge and your files slide in. Read Markdown, flip through photos, merge and compress PDFs.">
 <style>
   :root {
     --bg: #fbfaf7; --fg: #24221f; --muted: #6b665e; --line: #e4e0d8; --accent: #2f6f9f; --box: #f1eee7; --key: #ffffff;
@@ -40,13 +42,38 @@
   td:first-child { white-space: nowrap; padding-right: 14px; }
   td { overflow-wrap: anywhere; }
   .tag { font-size: 0.78em; font-weight: 600; letter-spacing: 0.03em; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 0 7px; margin-left: 4px; white-space: nowrap; }
+  .hero { background: #e9f1fb; color: #1d2430; }
+  .hero-in { max-width: 56rem; margin: 0 auto; padding: 44px 16px 40px; text-align: center; }
+  .hero .icon { width: 84px; height: 84px; display: block; margin: 0 auto 6px; }
+  .hero .name { font-weight: 700; font-size: 1.15rem; color: #2c6fd1; margin: 0 0 10px; }
+  .hero h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.08; margin: 0 0 12px; letter-spacing: -0.025em; text-wrap: balance; }
+  .hero .tag-line { font-size: 1.05rem; line-height: 1.45; color: #4d5868; margin: 0 auto 20px; max-width: 34rem; text-wrap: balance; }
+  .hero .store { display: inline-block; border-radius: 9px; }
+  .hero .store img { display: block; height: 44px; width: auto; }
+  .hero .shot { display: block; width: 100%; height: auto; margin-top: 28px; border-radius: 14px; border: 1px solid #c9d8ec; }
+  .more { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 12px; margin: 1.4em 0 0; }
+  .also { display: flex; align-items: center; gap: 14px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--key); color: var(--fg); text-decoration: none; line-height: 1.4; }
+  .also:hover { border-color: var(--accent); }
+  .also img { width: 48px; height: 48px; display: block; flex: none; }
+  .also .sq { border-radius: 11px; }
+  .also b { display: block; }
+  .also span { color: var(--muted); font-size: 0.95rem; }
   footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
 </style>
 </head>
 <body>
+<header class="hero">
+<div class="hero-in">
+<img class="icon" src="img/icon.png" alt="" width="84" height="84">
+<p class="name">SideDrawer</p>
+<h1>Your files, at the edge of your Mac’s screen</h1>
+<p class="tag-line">Push the pointer to the edge and they slide in. Move away and they slide back. No data collected.</p>
+<a class="store" href="https://apps.apple.com/app/id6836152834"><img src="../badges/mac-app-store-black.svg" alt="Download on the Mac App Store" width="172" height="44"></a>
+<img class="shot" src="img/one-push.webp" alt="SideDrawer sliding in from the left edge of a Mac’s screen, next to a list of its PDF, picture, Markdown and file tools" width="1760" height="1100">
+</div>
+</header>
 <main>
-<h1>SideDrawer Support</h1>
-<p class="lede">SideDrawer is a file drawer for your Mac: it slides in from the screen edge when you need your files and slides away when you don’t.</p>
+<h2 style="margin-top:0">Support</h2>
 <div class="contact">
 <p><strong>Need help?</strong> Email <a href="mailto:rabbitoken22@gmail.com">rabbitoken22@gmail.com</a>. Include your macOS version, the SideDrawer version (… menu › <strong>About SideDrawer</strong>) and what happened.</p>
 </div>
@@ -69,6 +96,10 @@
 <p>Press <kbd>⌘</kbd> <kbd>Z</kbd> in the drawer, once per step. Items in the Trash can also be put back from the Trash.</p>
 <h3>The shortcut does nothing.</h3>
 <p>Another app may already use it. Pick a different one under … menu › <strong>Shortcut</strong>.</p>
+<div class="more">
+<a class="also" href="../"><img class="sq" src="../img/icon.png" alt="" width="48" height="48"><div><b>SideScoop</b><span>Notes and to-dos at the edge of your screen. Mac and iPhone.</span></div></a>
+<a class="also" href="../diaryhop/"><img class="sq" src="../diaryhop/icon.png" alt="" width="48" height="48"><div><b>Diary Hop</b><span>A journal you pass around with friends. iPhone and iPad.</span></div></a>
+</div>
 <footer>SideDrawer · Support</footer>
 </main>
 </body>
